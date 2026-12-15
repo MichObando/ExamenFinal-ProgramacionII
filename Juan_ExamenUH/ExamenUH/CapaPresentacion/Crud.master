@@ -1,0 +1,22 @@
+﻿<%@ Master Language="C#" %>
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Administración de catálogos</title>
+    <link href="Crud.css" rel="stylesheet" />
+</head>
+<body>
+<form id="form1" runat="server">
+    <main class="contenedor">
+        <nav aria-label="Catálogos">
+            <asp:HyperLink runat="server" NavigateUrl="~/CapaPresentacion/TiposPersona.aspx" Text="Tipos de persona" />
+            <asp:HyperLink runat="server" NavigateUrl="~/CapaPresentacion/Roles.aspx" Text="Roles" />
+        </nav>
+        <asp:ContentPlaceHolder ID="ContenidoPrincipal" runat="server" />
+    </main>
+</form>
+</body>
+</html>
+

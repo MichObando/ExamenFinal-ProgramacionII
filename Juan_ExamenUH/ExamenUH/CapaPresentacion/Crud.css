@@ -1,0 +1,26 @@
+﻿body { font-family: Arial, sans-serif; background: #f4f6f8; color: #243142; margin: 0; }
+.contenedor { max-width: 900px; margin: 32px auto; padding: 24px; background: white; border: 1px solid #d4dce5; border-radius: 6px; }
+nav { display: flex; gap: 24px; padding-bottom: 16px; border-bottom: 1px solid #ddd; }
+a { color: #164f88; }
+.campo { margin: 18px 0; }
+.campo label { display: block; margin-bottom: 8px; }
+input[type=text] { box-sizing: border-box; width: 100%; max-width: 480px; padding: 10px; }
+.acciones { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+input[type=submit] { padding: 10px 16px; cursor: pointer; }
+input:disabled { cursor: default; }
+.mensaje { display: block; padding: 12px; margin: 16px 0; background: #edf3fa; }
+.error { background: #ffeded; color: #912222; }
+.exito { background: #e9f6ee; color: #205e38; }
+.tabla { width: 100%; border-collapse: collapse; }
+.tabla th, .tabla td { padding: 10px; border: 1px solid #ddd; text-align: left; }
+.tabla th { background: #edf3fa; }
+@media (max-width: 600px) { .contenedor { margin: 8px; padding: 12px; } }
+
+
+.tabla { table-layout: fixed; }
+.tabla td, .tabla th { overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+    .tabla td, .tabla th { padding: 6px 3px; font-size: 14px; }
+    .tabla th:nth-child(2) { width: 16%; }
+    .tabla th:first-child { width: 27%; }
+}

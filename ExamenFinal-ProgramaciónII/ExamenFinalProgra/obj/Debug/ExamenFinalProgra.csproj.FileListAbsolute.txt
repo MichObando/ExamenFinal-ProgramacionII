@@ -1,0 +1,7 @@
+C:\Users\oband\Documents\ExamenFinal-ProgramaciónII\ExamenFinalProgra\bin\ExamenFinalProgra.dll.config
+C:\Users\oband\Documents\ExamenFinal-ProgramaciónII\ExamenFinalProgra\bin\ExamenFinalProgra.dll
+C:\Users\oband\Documents\ExamenFinal-ProgramaciónII\ExamenFinalProgra\bin\ExamenFinalProgra.pdb
+C:\Users\oband\Documents\ExamenFinal-ProgramaciónII\ExamenFinalProgra\obj\Debug\ExamenFinalProgra.csproj.AssemblyReference.cache
+C:\Users\oband\Documents\ExamenFinal-ProgramaciónII\ExamenFinalProgra\obj\Debug\ExamenFinalProgra.csproj.CoreCompileInputs.cache
+C:\Users\oband\Documents\ExamenFinal-ProgramaciónII\ExamenFinalProgra\obj\Debug\ExamenFinalProgra.dll
+C:\Users\oband\Documents\ExamenFinal-ProgramaciónII\ExamenFinalProgra\obj\Debug\ExamenFinalProgra.pdb

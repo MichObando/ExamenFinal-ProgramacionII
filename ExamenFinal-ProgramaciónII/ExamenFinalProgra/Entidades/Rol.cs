@@ -1,0 +1,9 @@
+﻿namespace ExamenFinalProgra.Entidades
+{
+    public class Rol
+    {
+        public int Id { get; set; }
+        public string Nombre { get; set; }
+        public bool EsAdministrador { get; set; }
+    }
+}

@@ -1,0 +1,50 @@
+﻿
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage.master.cs" Inherits="ExamenUH.CapaPresentacion.MasterPage" %>
+
+<!DOCTYPE html>
+
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" /> <%--formato de caracteres de la pagina--%>
+    <meta name="viewport" content="width=device-width, initial-scale=1" /> <%--compatibilidad con celulares--%>
+    <title>Plataforma de Exámenes</title>
+    <link runat="server" href="~/CapaPresentacion/Estilos/estilos.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <header>
+            <h1>Plataforma de Exámenes</h1>
+            <asp:Label ID="lblUsuario" runat="server" />
+        </header>
+
+        <nav>
+            <a href="Inicio.aspx">Inicio</a>
+            <a href="Examen.aspx">Examen</a>
+            <a href="Historial.aspx">Historial</a>
+
+            <asp:PlaceHolder ID="MenuAdmin" runat="server">
+                <a href="Roles.aspx">Roles</a>
+                <a href="TiposPersona.aspx">Tipos de Persona</a>
+                <a href="Personas.aspx">Personas</a>
+                <a href="Usuarios.aspx">Usuarios</a>
+                <a href="Preguntas.aspx">Preguntas</a>
+            </asp:PlaceHolder>
+
+            <asp:LinkButton ID="btnCerrarSesion" runat="server" CssClass="cerrar-sesion" OnClick="btnCerrarSesion_Click">Cerrar sesión</asp:LinkButton>
+        </nav>
+
+        <main>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+
+        <footer>
+            <p>Plataforma de Exámenes</p>
+        </footer>
+
+    </form>
+</body>
+</html>

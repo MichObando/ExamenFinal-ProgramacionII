@@ -47,5 +47,4 @@ Entidades = clases que representan las tablas (parámetros)
 Se consulto diferentes formas de mejorar los aspectos internos del código,
 diseño y funcionales como:
    - Consultamos cómo guardar las claves con SHA-256 en lugar de texto plano.
-   - Consultamos cómo mejorar el aspecto del diseño.
    - Consultamos cómo controlar mejor el manejo de errores

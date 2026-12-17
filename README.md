@@ -20,7 +20,7 @@ juan.ramirez@uh.com - Juan2026* - Estudiante
 
 ## Diagrama de capas
 
-CapaPresentacion = (páginas .aspx, MasterPage, CSS)
+CapaPresentacion = (páginas .aspx, CSS)
 
 CapaLogica       = (reglas: validar, calificar, aprobar)
 
